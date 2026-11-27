@@ -1,4 +1,4 @@
-# 📱 Swift iOS Projects
+# 📱 Swift iOS 
 
 A showcase of two campus-focused iOS applications built with **Swift**: **Campus Companion** and **Campus Club Connect**. The screenshots below demonstrate the user interfaces and workflows implemented in each app.
 
@@ -67,11 +67,6 @@ A showcase of two campus-focused iOS applications built with **Swift**: **Campus
 
 ---
 
-## 🛠️ Technology
-
-- Swift
-- Xcode
-- Apple iOS SDK
 
 ## 📁 Repository Contents
 
