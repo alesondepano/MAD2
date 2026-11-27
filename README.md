@@ -66,15 +66,3 @@ A showcase of two campus-focused iOS applications built with **Swift**: **Campus
 <p align="center"><sub>Club Details</sub> &nbsp; | &nbsp; <sub>Add Club Form</sub></p>
 
 ---
-
-
-## 📁 Repository Contents
-
-```text
-README.md
-screenshots/
-  campus-companion/       # 10 screenshots
-  campus-club-connect/    # 5 screenshots
-```
-
-> **Note:** This showcase contains the README and screenshots only. Add the Xcode project source folders separately if you want to publish the app code as well. Some screenshots show simulator/demo content, and a server response message does not by itself establish a production backend integration.
