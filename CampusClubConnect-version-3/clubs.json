@@ -1,0 +1,27 @@
+[
+  {
+    "name": "FEU Tech Developers",
+    "category": "Technology",
+    "iconName": "chevron.left.forwardslash.chevron.right"
+  },
+  {
+    "name": "Campus Creatives",
+    "category": "Arts and Design",
+    "iconName": "paintpalette.fill"
+  },
+  {
+    "name": "Green Circle",
+    "category": "Environment",
+    "iconName": "leaf.fill"
+  },
+  {
+    "name": "Student Volunteers",
+    "category": "Community Service",
+    "iconName": "hands.sparkles.fill"
+  },
+  {
+    "name": "Athletics Club",
+    "category": "Sports",
+    "iconName": "figure.run"
+  }
+]
